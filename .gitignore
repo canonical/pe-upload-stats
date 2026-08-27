@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Editor / OS cruft ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# --- Launchpad OAuth credentials / cache (never commit secrets) ---
+credentials-*.txt
+.cache/
+
+# --- Generated output artifacts ---
+# Full-scan details, per-quarter details, and all rendered reports.
+pe-upload-stats-details_*.csv
+pe-upload-stats-report_*.txt
+pe-upload-stats-counts_*.txt
+
+# --- Local archive of old runs ---
+old/
